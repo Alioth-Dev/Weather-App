@@ -1,15 +1,47 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Weather App</title>
 </head>
+
 <body>
     <header class="header">
-        h
+        <div class="logo">
+            <img src="./svg/umbrella-wind.svg" alt="" class="logoIcon">
+            <p class="logoText">Weatherify</p>
+        </div>
+        <div class="searchForm">
+            <input type="text" class="searchInput" placeholder="Search city..." />
+            <button class="searchBtn">Search</button>
+        </div>
+        <div class="unitChanger">
+            <button class="unitBtn active">°C</button>
+            <button class="unitBtn">°F</button>
+        </div>
     </header>
-    <div class="container"></div>
+    <div class="container">
+        <div class="currentWeatherCard">
+            <div class="locationTime">
+                <p class="location">Kanpur</p>
+                <p class="time">13th April, 2026 23:22 PM</p>
+            </div>
+            <div class="currentTemp">
+                <div class="temperature">24 °C</div>
+                <div class="temperatureSvg">
+                    <img class="weatherIcon" src="./svg/day.svg" alt="" />
+                </div>
+            </div>
+            <div class="miscInfo">
+                <div class="humidity">2%</div>
+                <div class="precipitation">0%</div>
+                <div class="wind">19 km/h</div>
+            </div>
+        </div>
+    </div>
     <footer class="footer"></footer>
 </body>
+
 </html>

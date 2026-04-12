@@ -1,26 +1,155 @@
 @import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
 
+:root {
+  /* Colors */
+  --color-bg-dark: #0b0d17;
+  --color-bg-mid: #2d3a54;
+  --color-accent-blue: #a3c9e2;
+  --color-off-white: #f4f6f8;
+  --color-gold: #d4af37;
+
+  /* Typography */
+  --font-size-sm: 0.85rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.5rem;
+  --font-size-xl: 2.5rem;
+
+  /* Spacing */
+  --spacing-sm: 0.5em;
+  --spacing-md: 1em;
+  --spacing-lg: 2em;
+
+  /* Border radius */
+  --radius: 0.7em;
+}
+
 * {
   padding: 0;
   margin: 0;
   box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
 }
 
 body {
-  background: #2d3a54
+  background: var(--color-bg-mid);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header Styling */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--color-bg-dark);
+  height: 3.7em;
+  padding: 0 var(--spacing-lg);
 }
 
 
-.header {
-  background: #0b0d17;
-  height: 3.7em;
+/* Logo Styling */
+.logo {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.logo>img {
+  width: 4em;
+}
+
+.logo>p{
+  color: var(--color-off-white);
+  font-weight: 600;
+  font-size: var(--font-size-lg)
+}
+
+/* Styling Search Form */
+.searchForm {
+  display: flex;
+  align-items: center;
+  border: 1px solid rgba(163, 201, 226, 0.35);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.searchInput {
+  background: transparent;
+  border: none;
+  outline: none;
+  padding: 0 var(--spacing-md);
+  height: 2.2em;
+  color: var(--color-off-white);
+  font-size: var(--font-size-sm);
+  width: 200px;
+}
+
+.searchInput::placeholder {
+  color: rgba(244, 246, 248, 0.4);
+}
+
+.searchBtn {
+  background: var(--color-accent-blue);
+  border: none;
+  cursor: pointer;
+  padding: 0 var(--spacing-md);
+  height: 2.2em;
+  color: var(--color-bg-dark);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+}
+
+.searchBtn:hover {
+  background: var(--color-off-white);
+}
+
+.unitChanger {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.unitBtn {
+  background: transparent;
+  border: 1px solid rgba(244, 246, 248, 0.3);
+  border-radius: var(--radius);
+  cursor: pointer;
+  padding: 4px 12px;
+  color: var(--color-off-white);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+}
+
+.unitBtn.active {
+  background: var(--color-gold);
+  border-color: var(--color-gold);
+  color: var(--color-bg-dark);
+}
+
+.unitBtn:hover:not(.active) {
+  border-color: var(--color-off-white);
 }
 
 .container {
-  height: 100vh;
+  min-height: calc(100vh - 3.7em - 3.6em);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-self: center;
+}
+
+.currentWeatherCard {
+  width: 37em;
+  height: 30em;
+  background: var(--color-accent-blue);
+  border-radius: 0.7em;
+  padding: 1em;
+}
+
+.weatherIcon {
+  width: 20em;
 }
 
 .footer {
-  background: #0b0d17;
-  height: 3.7em;
+  background: var(--color-bg-dark);
+  height: 3.6em;
 }
