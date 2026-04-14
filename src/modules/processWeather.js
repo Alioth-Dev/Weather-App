@@ -1,0 +1,1 @@
+// Takes the Raw Json and convert it to Meaning full object and gets the required Data only (Temp, humidity, precipitation, wind and also time date year)
