@@ -29,4 +29,10 @@ export function locationSearch(searchFn) {
     searchBtn.addEventListener("click", () => {
         searchFn(searchCity.value)
     })
+
+    searchCity.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") {
+            searchFn(searchCity.value)
+        }
+    })
 }
