@@ -1,61 +1,62 @@
 <!doctype html>
 <html lang="en">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Weather App</title>
-</head>
+  </head>
 
-<body>
+  <body>
     <header class="header">
-        <div class="logo">
-            <img src="./svg/umbrella-wind.svg" alt="" class="logoIcon">
-            <p class="logoText">Weatherify</p>
-        </div>
-        <div class="searchForm">
-            <input type="text" class="searchInput" placeholder="Search city..." />
-            <button class="searchBtn">Search</button>
-        </div>
-        <div class="unitChanger">
-            <button class="unitBtn active celsiusBtn">°C</button>
-            <button class="unitBtn fahrenheitBtn">°F</button>
-        </div>
+      <div class="logo">
+        <img src="./svg/umbrella-wind.svg" alt="" class="logoIcon" />
+        <p class="logoText">Weatherify</p>
+      </div>
+      <div class="searchForm">
+        <input type="text" class="searchInput" placeholder="Search city..." />
+        <button class="searchBtn">Search</button>
+      </div>
+      <div class="unitChanger">
+        <button class="unitBtn active">°C</button>
+        <button class="unitBtn">°F</button>
+      </div>
     </header>
     <div class="container">
-        <div class="currentWeatherCard">
-            <div class="locationTime">
-                <div class="location">
-                    <img class="locationIcon" src="./svg/location-filled.svg" alt="">
-                    <p class="locationName">Kanpur</p>
-                </div>
-                <p class="time">13th April, 2026 23:22 PM</p>
-            </div>
-            <div class="currentTemp">
-                <div class="temperature">24° C</div>
-                <div class="temperatureSvg">
-                    <img class="weatherIcon" src="./svg/day.svg" alt="" />
-                </div>
-            </div>
-            <div class="miscInfo">
-                <div class="humidity">
-                    <img src="./svg/humidity.svg" alt="">
-                    <span>5 %</span>
-                </div>
-                <div class="precipitation">
-                    <img src="./svg/rain.svg" alt="">
-                    <span>5 %</span>
-                </div>
-                <div class="wind">
-                    <img src="./svg/wind.svg" alt="">
-                    <span>2 km/hr</span>
-                </div>
-            </div>
+      <div class="currentWeatherCard">
+        <div class="locationTime">
+          <div class="location">
+            <img class="locationIcon" src="./svg/location-filled.svg" alt="" />
+            <p class="locationName">Kanpur</p>
+          </div>
+          <p class="time">13th April, 2026 23:22 PM</p>
         </div>
+        <div class="currentTemp">
+          <div class="temperature">
+            <span class="temperatureValue">24</span>
+            <span class="temperatureUnit">°C</span>
+          </div>
+          <div class="temperatureSvg">
+            <img class="weatherIcon" src="./svg/day.svg" alt="" />
+          </div>
+        </div>
+        <div class="miscInfo">
+          <div class="humidity">
+            <img src="./svg/humidity.svg" alt="" />
+            <span>5 %</span>
+          </div>
+          <div class="precipitation">
+            <img src="./svg/rain.svg" alt="" />
+            <span>5 %</span>
+          </div>
+          <div class="wind">
+            <img src="./svg/wind.svg" alt="" />
+            <span>2 km/hr</span>
+          </div>
+        </div>
+      </div>
     </div>
     <footer class="footer">
-        <p>Weatherify - <a href="#">by Utkarsh Yadav</a></p>
+      <p>Weatherify - <a href="#">by Utkarsh Yadav</a></p>
     </footer>
-</body>
-
+  </body>
 </html>

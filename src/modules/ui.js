@@ -6,23 +6,18 @@ const searchBtn = document.querySelector(".searchBtn")
 const unitBtn = document.querySelector(".unitBtn.active")
 const locationName = document.querySelector(".locationName")
 const time = document.querySelector(".time")
-const temperature = document.querySelector(".temperature")
+const temperature = document.querySelector(".temperatureValue")
 const weatherIcon = document.querySelector(".weatherIcon")
 const humidity = document.querySelector(".humidity span")
 const precipitation = document.querySelector(".precipitation span")
 const wind = document.querySelector(".wind span")
 
-const demoObj = {
-    time: "14th April",
-    city: "Kanpur",
-    temperature: 24,
-    humidity: 3,
-    precipitation: 40,
-    wind: 20,
-}
+
 
 export async function displayWeather(weatherObj) {
     // Will Just Change DOM values according to Object key Value pairs
+    console.log(weatherObj)
+    temperature.textContent = weatherObj.temperature
 }
 
 export function locationSearch(searchFn) {
