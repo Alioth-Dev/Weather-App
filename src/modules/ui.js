@@ -5,8 +5,9 @@ const searchCity = document.querySelector(".searchInput")
 const searchBtn = document.querySelector(".searchBtn")
 const unitBtn = document.querySelector(".unitBtn.active")
 const locationName = document.querySelector(".locationName")
-const time = document.querySelector(".time")
+const dateTime = document.querySelector(".time")
 const temperature = document.querySelector(".temperatureValue")
+const temperatureUnit = document.querySelector(".temperatureUnit")
 const weatherIcon = document.querySelector(".weatherIcon")
 const humidity = document.querySelector(".humidity span")
 const precipitation = document.querySelector(".precipitation span")
@@ -14,10 +15,15 @@ const wind = document.querySelector(".wind span")
 
 
 
-export async function displayWeather(weatherObj) {
+export function displayWeather(weatherObj) {
     // Will Just Change DOM values according to Object key Value pairs
     console.log(weatherObj)
-    temperature.textContent = weatherObj.temperature
+    locationName.textContent = weatherObj.city;
+    dateTime.textContent = weatherObj.dateTime;
+    temperature.textContent = weatherObj.temperature;
+    humidity.textContent = weatherObj.humidity;
+    precipitation.textContent = weatherObj.precipitation;
+    wind.textContent = `${weatherObj.wind} km/hr`;
 }
 
 export function locationSearch(searchFn) {

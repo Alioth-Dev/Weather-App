@@ -16,3 +16,7 @@ async function searchHandler(location) {
 
 
 locationSearch(searchHandler)
+
+// Initializing App
+
+searchHandler("Kanpur")

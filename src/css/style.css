@@ -166,6 +166,10 @@ body {
   font-size: var(--font-size-lg)
 }
 
+.locationName::first-letter {
+  text-transform: capitalize
+}
+
 .locationIcon {
   width: 2em;
 }
@@ -178,7 +182,7 @@ body {
   align-items: center;
 }
 
-.temperature {
+.temperatureValue, .temperatureUnit {
   font-weight: 600;
   font-size: var(--font-size-xl);
 }
