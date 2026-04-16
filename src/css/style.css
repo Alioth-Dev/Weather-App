@@ -192,6 +192,13 @@ body {
   padding: 0;
 }
 
+.weatherCondition {
+  margin: auto;
+  font-style: italic;
+  font-weight: 500;
+  font-size: var(--font-size-base);
+}
+
 .miscInfo {
   display: flex;
   justify-content: center;
