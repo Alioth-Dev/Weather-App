@@ -3,10 +3,14 @@
 export function processWeather(rawData) {
     const processedData = {
         city: rawData.resolvedAddress,
-        dateTime: rawData.days[0].datetime,
+        dateTime: new Date(rawData.days[0].datetime).toLocaleDateString('en-US', {
+            day: 'numeric',
+            month: 'long',
+            year: 'numeric'
+        }),
         temperature: rawData.currentConditions.temp,
         icon: rawData.currentConditions.icon,
-        condition: rawData.currentConditions.condition,
+        condition: rawData.currentConditions.conditions,
         humidity: rawData.currentConditions.humidity,
         precipitation: rawData.currentConditions.precipprob,
         wind: rawData.currentConditions.windspeed,

@@ -14,44 +14,56 @@ const precipitation = document.querySelector(".precipitation span");
 const wind = document.querySelector(".wind span");
 
 export function displayWeather(weatherObj) {
-  // Will Just Change DOM values according to Object key Value pairs
-  console.log(weatherObj);
-  locationName.textContent = weatherObj.city;
-  dateTime.textContent = weatherObj.dateTime;
-  temperature.textContent = weatherObj.temperature;
-  humidity.textContent = `${weatherObj.humidity} %`;
-  precipitation.textContent = `${weatherObj.precipitation} %`;
-  wind.textContent = `${weatherObj.wind} km/hr`;
+    // Will Just Change DOM values according to Object key Value pairs
+    console.log(weatherObj);
+    locationName.textContent = weatherObj.city;
+    dateTime.textContent = weatherObj.dateTime;
+    temperature.textContent = weatherObj.temperature;
+    weatherIcon.src = `https://cdn.meteocons.com/3.0.0-next.10/svg/fill/${weatherObj.icon}.svg`
+    humidity.textContent = `${weatherObj.humidity} %`;
+    precipitation.textContent = `${weatherObj.precipitation} %`;
+    wind.textContent = `${weatherObj.wind} km/hr`;
 }
 
 export function locationSearch(searchFn) {
-  searchBtn.addEventListener("click", () => {
-    searchFn(searchCity.value);
-  });
+    searchBtn.addEventListener("click", () => {
+        searchFn(searchCity.value);
+    });
 
-  searchCity.addEventListener("keydown", (e) => {
-    if (e.key === "Enter") {
-      searchFn(searchCity.value);
-    }
-  });
+    searchCity.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") {
+            searchFn(searchCity.value);
+        }
+    });
 }
 
 export function unitChanger(unitConverter) {
-  unitBtn.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      if (btn.classList.contains("active")) return  // ← already selected, stop here
+    unitBtn.forEach((btn) => {
+        btn.addEventListener("click", () => {
+            if (btn.classList.contains("active")) return  // ← already selected, stop here
 
-  // swap active class
-  unitBtn.forEach(b => b.classList.remove("active"))
-  btn.classList.add("active")
-       const tempInFahrenheit = unitConverter(
-        temperature.textContent,
-        temperatureUnit.textContent,
-      );
-      temperature.textContent = tempInFahrenheit;
-      temperatureUnit.textContent = btn.textContent;
+            // swap active class
+            unitBtn.forEach(b => b.classList.remove("active"))
+            btn.classList.add("active")
+            const tempInFahrenheit = unitConverter(
+                temperature.textContent,
+                temperatureUnit.textContent,
+            );
+            temperature.textContent = tempInFahrenheit;
+            temperatureUnit.textContent = btn.textContent;
 
-     
+
+        });
     });
-  });
+}
+
+
+export function displayError(message) {
+    locationName.textContent = message;
+    dateTime.textContent = "--";
+    temperature.textContent = "--";
+    weatherIcon.src = "https://cdn.meteocons.com/3.0.0-next.10/svg/monochrome/not-available.svg"
+    humidity.textContent = `-- %`;
+    precipitation.textContent = `-- %`;
+    wind.textContent = `-- km/hr`;
 }
