@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+  <script defer src="main.js"></script></head>
+
+  <body>
+    <header class="header">
+      <div class="logo">
+        <img src="f89d281edd4ece57ea33.svg" alt="" class="logoIcon" />
+        <p class="logoText">Weatherify</p>
+      </div>
+      <div class="searchForm">
+        <input type="text" class="searchInput" placeholder="Search city..." />
+        <button class="searchBtn">Search</button>
+      </div>
+      <div class="unitChanger">
+        <button class="unitBtn active">°C</button>
+        <button class="unitBtn">°F</button>
+      </div>
+    </header>
+    <div class="container">
+      <div class="currentWeatherCard">
+        <div class="locationTime">
+          <div class="location">
+            <img class="locationIcon" src="338694ccf8ebc3f4ff92.svg" alt="" />
+            <p class="locationName">--</p>
+          </div>
+          <p class="time">--</p>
+        </div>
+        <div class="currentTemp">
+          <div class="temperature">
+            <span class="temperatureValue">--</span>
+            <span class="temperatureUnit">°C</span>
+          </div>
+          <div class="temperatureSvg">
+            <img class="weatherIcon" src="https://cdn.meteocons.com/3.0.0-next.10/svg/monochrome/not-available.svg" alt="" />
+          </div>
+        </div>
+        <div class="weatherCondition">
+          <p class="conditon">--</p>
+        </div>
+        <div class="miscInfo">
+          <div class="humidity">
+            <img src="df9b3c81948ac26cb4ec.svg" alt="" />
+            <span>--</span>
+          </div>
+          <div class="precipitation">
+            <img src="bb1a2bbd4f9a77310902.svg" alt="" />
+            <span>--</span>
+          </div>
+          <div class="wind">
+            <img src="9cb5f330e4d8f7ec5630.svg" alt="" />
+            <span>--</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer class="footer">
+      <p>Weatherify - <a href="https://github.com/Alioth-Dev">by Utkarsh Yadav</a></p>
+    </footer>
+  </body>
+</html>
